@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Editar mi página</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' https://api.github.com; form-action 'none'; base-uri 'none'">
+<style>
+@font-face{font-family:DM;font-weight:400;src:url(../fuentes/dm-sans-latin-400-normal.woff2)}@font-face{font-family:DM;font-weight:600;src:url(../fuentes/dm-sans-latin-600-normal.woff2)}
+:root{color-scheme:light;--vino:#6b0f14;--cielo:#c3d6e8;--crema:#fbf6ee;--arena:#f0dfd0;--tinta:#2a1214}
+*{box-sizing:border-box;min-width:0;margin:0}[hidden]{display:none!important}
+body{background:var(--crema);color:var(--tinta);font:16px/1.45 DM,system-ui,sans-serif;padding-bottom:120px}
+.in{max-width:640px;margin:auto;padding-inline:18px}
+h1{font-size:30px;font-weight:600;letter-spacing:-.03em;line-height:1.1}h2{font-size:22px;letter-spacing:-.02em;margin:28px 0 6px}
+button,.bt{font:600 16px DM,sans-serif;border:0;border-radius:99px;min-height:48px;padding:0 20px;background:var(--cielo);color:var(--tinta);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+.v{background:var(--vino);color:var(--crema)}.t{background:none;text-decoration:underline;padding:0 8px;min-height:44px}button:disabled{opacity:.5}
+:focus-visible{outline:3px solid #7f9dbd;outline-offset:2px}
+label{display:block;font-weight:600;margin-top:16px}label small,.nota{display:block;font-weight:400;font-size:14px;color:#6a4c4e}
+input:not([type=file],[type=checkbox]),textarea,select{width:100%;font:16px DM,sans-serif;color:inherit;background:#fff;border:1.5px solid #cbb7ab;border-radius:12px;padding:12px 14px;margin-top:6px}textarea{min-height:92px;resize:vertical}
+nav{position:sticky;top:0;z-index:2;background:var(--crema);border-bottom:1px solid #e3d3c5}nav .in{display:flex;gap:2px;overflow-x:auto;padding-block:10px}nav button{flex:none;min-height:44px;padding:0 11px;background:none}nav [aria-selected=true]{background:var(--vino);color:var(--crema)}
+.fila{display:flex;align-items:center;gap:12px;width:100%;text-align:left;justify-content:start;background:#fff;border-radius:14px;padding:8px 14px 8px 8px;margin-top:10px;min-height:76px}
+.mini{width:60px;height:60px;border-radius:9px;background:var(--cielo);overflow:hidden;flex:none;display:block}.mini img,.mini svg{width:100%;height:100%;object-fit:cover;display:block}
+.fila>span:nth-child(2){flex:1}.fila small{display:block;font-weight:400;font-size:14px;color:#6a4c4e}
+.foto{display:flex;gap:14px;align-items:center;margin-top:8px}.foto .mini{width:104px;height:124px}.foto div{display:grid;gap:4px;justify-items:start}
+.sube{position:relative;overflow:hidden}.sube input{position:absolute;inset:0;opacity:0;cursor:pointer;font-size:0}.sube:focus-within{outline:3px solid #7f9dbd;outline-offset:2px}
+.acc{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.ck{display:flex;gap:12px;align-items:center;min-height:44px}.ck input{width:24px;height:24px;accent-color:var(--vino)}
+#barra{position:fixed;inset:auto 0 0;background:var(--tinta);color:var(--crema);z-index:3;padding:12px 0 max(12px,env(safe-area-inset-bottom))}#barra .in{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center}#estado{flex:1 1 100%;font-size:15px}#barra .v{flex:1;background:var(--crema);color:var(--vino)}
+#entrar{padding-top:12vh}#entrar button{width:100%;margin-top:18px}#error{color:#a3121b;font-weight:600;margin-top:12px}
+</style></head><body>
+<form id="entrar" class="in" hidden><h1>Editar mi página</h1><p style="margin-top:10px">Pega tu clave para entrar. Solo se pide la primera vez en cada teléfono.</p>
+<label for="clave">Clave<input id="clave" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" required></label><p id="error" role="alert"></p><button class="v">Entrar</button></form>
+<div id="panel" hidden><nav aria-label="Secciones"><div class="in" id="tabs"></div></nav><div class="in" id="vista"></div>
+<div id="barra"><div class="in"><p id="estado" role="status"></p><a class="bt" id="previa" href="../?borrador" target="_blank">Ver cómo queda</a><button class="v" id="publicar">Publicar</button></div></div></div>
+<script src="../dibujos.js"></script><script src="editar.js?v=1"></script></body></html>

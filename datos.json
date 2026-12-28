@@ -1,0 +1,185 @@
+{
+ "perfil": {
+  "portada": "fotos/mel-portada.jpg",
+  "etiquetas": "skincare, makeup, outfits",
+  "lema": "Skincare, makeup y outfits sin gastar de más"
+ },
+ "sobre": {
+  "texto": "",
+  "foto": "fotos/mel-espejo.jpg"
+ },
+ "tienda": {
+  "texto": "Makeup y skincare de Farmasi, en mi tienda Mel Beauty.",
+  "boton": "Ir a mi tienda Farmasi",
+  "link": "https://www.farmasius.com/melanieortegagt"
+ },
+ "redes": [
+  {
+   "nombre": "Instagram",
+   "link": "https://www.instagram.com/mel.stephan"
+  },
+  {
+   "nombre": "TikTok",
+   "link": "https://www.tiktok.com/@mel.stephan"
+  },
+  {
+   "nombre": "YouTube",
+   "link": "https://www.youtube.com/@melstephan"
+  },
+  {
+   "nombre": "Mel Beauty",
+   "link": "https://www.instagram.com/melbeauty.gt"
+  }
+ ],
+ "colabs": {
+  "texto": "¿Tienes una marca y quieres trabajar conmigo? Escríbeme:",
+  "correo": "mstephan.ortega@gmail.com"
+ },
+ "tiendas": [
+  {
+   "id": "guate",
+   "nombre": "Skincare en Guate",
+   "lugar": "Yumago Kmart",
+   "instagram": "yumagokmart"
+  },
+  {
+   "id": "farmasi",
+   "nombre": "Farmasi",
+   "lugar": "Mel Beauty",
+   "instagram": "melbeauty.gt"
+  },
+  {
+   "id": "temu",
+   "nombre": "Temu",
+   "lugar": "Temu",
+   "instagram": ""
+  },
+  {
+   "id": "shein",
+   "nombre": "Shein",
+   "lugar": "Shein",
+   "instagram": ""
+  }
+ ],
+ "productos": [
+  {
+   "nombre": "Crema Relief 345 de Dr. Althea",
+   "nota": "Se ha vuelto de mis favoritos porque me deja la piel limpia de granos, hidratada y con efecto glass skin.",
+   "tienda": "guate",
+   "foto": "",
+   "dibujo": "tubo",
+   "link": "https://yumagokmart.com/tienda/crema-relief-345-de-dr-althea-50ml/",
+   "oculto": false
+  },
+  {
+   "nombre": "Sérum de ácido azelaico de Nineless",
+   "nota": "Me ayudó a reducir el acné y controlar la grasa de la piel.",
+   "tienda": "guate",
+   "foto": "",
+   "dibujo": "gotero",
+   "link": "https://yumagokmart.com/tienda/disponible-15-de-diciembre-serum-acido-azeclaico-de-nineless/",
+   "oculto": false
+  },
+  {
+   "nombre": "Fresh Green Rice Mochi Cleanser de Arencia",
+   "nota": "Mi limpiador favorito: desde que lo descubrí no dejo de usarlo. Limpia profundo y controla la grasa de la piel sin resecarla.",
+   "tienda": "guate",
+   "foto": "",
+   "dibujo": "tarro",
+   "link": "https://yumagokmart.com/tienda/arencia-fresh-green-rice-mochi-cleanser-120-g/",
+   "oculto": false
+  },
+  {
+   "nombre": "Tea Tree System de Dr. C. Tuna",
+   "nota": "Probé el sistema completo y ayudó a descongestionar mi piel, secando cada granito y cuidando la barrera cutánea.",
+   "tienda": "farmasi",
+   "foto": "",
+   "dibujo": "set",
+   "link": "https://www.farmasius.com/melanieortegagt/product-detail/dr-c-tuna-tea-tree-system?pid=PK93367",
+   "oculto": false
+  },
+  {
+   "nombre": "Beauty Booster Collagen sin sabor",
+   "nota": "Incluir colágeno en mi rutina me revitalizó la piel, el pelo y las uñas.",
+   "tienda": "farmasi",
+   "foto": "",
+   "dibujo": "polvo",
+   "link": "https://www.farmasius.com/melanieortegagt/product-detail/beauty-booster-collagen-unflavored-250gr?pid=1001139",
+   "oculto": false
+  },
+  {
+   "nombre": "Creamy Stick Blush, tono Joy",
+   "nota": "Amo usar la barrita de blush todos los días, no importa si me maquillo o no. Me deja un efecto de piel hidratada.",
+   "tienda": "farmasi",
+   "foto": "",
+   "dibujo": "barra",
+   "link": "https://www.farmasius.com/melanieortegagt/product-detail/creamy-stick-blush-joy?pid=1001705",
+   "oculto": false
+  },
+  {
+   "nombre": "Funda con ondas para iPhone",
+   "nota": "Mi case favorito. Es la borgoña, me gustó el color y la textura.",
+   "tienda": "temu",
+   "foto": "",
+   "dibujo": "estuche",
+   "link": "https://share.temu.com/tcwfPdTLedA",
+   "oculto": false
+  },
+  {
+   "nombre": "Organizador giratorio de maquillaje",
+   "nota": "Mis brochas ahora están organizadas.",
+   "tienda": "temu",
+   "foto": "",
+   "dibujo": "organizador",
+   "link": "https://share.temu.com/yINO8lOxQRA",
+   "oculto": false
+  },
+  {
+   "nombre": "Set de brochas de maquillaje",
+   "nota": "Amé la calidad.",
+   "tienda": "temu",
+   "foto": "",
+   "dibujo": "brochas",
+   "link": "https://share.temu.com/mrH5amTjBAA",
+   "oculto": false
+  },
+  {
+   "nombre": "Pantalón holgado de rayas SHEIN BAE",
+   "nota": "Cómodos, lindos y re bien para tallas petite.",
+   "tienda": "shein",
+   "foto": "",
+   "dibujo": "pantalon",
+   "link": "https://onelink.shein.com/65/6couxqg3l20p?shc=2_RzrccWv8vNL",
+   "oculto": false
+  },
+  {
+   "nombre": "Guantes de gym GOUNOD",
+   "nota": "Cuidar mis manos en el gym también era importante.",
+   "tienda": "shein",
+   "foto": "",
+   "dibujo": "guantes",
+   "link": "https://onelink.shein.com/65/6couzbo09e76?shc=2_RzrcFgtrce4",
+   "oculto": false
+  }
+ ],
+ "reels": [
+  {
+   "marca": "Nombre de la marca",
+   "texto": "Reel de ejemplo",
+   "link": "",
+   "portada": "fotos/mel-cafe.jpg"
+  },
+  {
+   "marca": "Nombre de la marca",
+   "texto": "Reel de ejemplo",
+   "link": "",
+   "portada": "fotos/mel-outfit.jpg"
+  },
+  {
+   "marca": "Nombre de la marca",
+   "texto": "Reel de ejemplo",
+   "link": "",
+   "portada": "fotos/mel-espejo.jpg"
+  }
+ ]
+}
