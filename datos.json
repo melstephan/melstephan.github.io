@@ -66,7 +66,7 @@
    "nombre": "Crema Relief 345 de Dr. Althea",
    "nota": "Se ha vuelto de mis favoritos porque me deja la piel limpia de granos, hidratada y con efecto glass skin.",
    "tienda": "guate",
-   "foto": "",
+   "foto": "fotos/my8zjc53-1.jpg",
    "dibujo": "tubo",
    "link": "https://yumagokmart.com/tienda/crema-relief-345-de-dr-althea-50ml/",
    "oculto": false
@@ -163,6 +163,12 @@
   }
  ],
  "reels": [
+  {
+   "marca": "",
+   "texto": "",
+   "link": "",
+   "portada": ""
+  },
   {
    "marca": "Nombre de la marca",
    "texto": "Reel de ejemplo",
